@@ -1,6 +1,6 @@
 # Repository roles, interfaces, and feedback
 
-This page is the authoritative guide to how the AI Enablement repositories and applied solution projects fit together. The AI Enablement Method connects the three inputs, while each repository remains authoritative for the material it owns.
+This page is the authoritative guide to how the AI Enablement repositories and applied solution projects fit together. The AI Enablement Method connects the three inputs, while each repository remains authoritative for the material it owns. The portfolio-wide [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle) defines the shared change-control and cross-repository impact process; it does not replace the responsibilities below.
 
 ![AI Enablement Documentation Model](repository-map.svg)
 
