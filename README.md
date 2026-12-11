@@ -8,6 +8,8 @@ Unless otherwise stated, original material in this repository—including docume
 
 **Repository map:** [How repository roles, interfaces, information flow, and feedback work](REPOSITORY-MAP.md).
 
+Portfolio-wide documentation lifecycle and cross-repository change control are maintained in the [AI Governance Documentation Lifecycle repository](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle). This repository remains authoritative for the AI Enablement Method and its repository interfaces; see the [local lifecycle guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-enablement-method.md).
+
 ![AI Enablement Documentation Model](repository-map.svg)
 
 ## Core distinction
