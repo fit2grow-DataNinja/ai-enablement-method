@@ -1,6 +1,6 @@
 # AI Enablement Method
 
-A developing method for assessing and preparing specific AI use cases by bringing together governance, organizational readiness, and use-case requirements.
+A developing method for applying different pathways to AI use cases by connecting governance, organizational readiness, and specific use-case requirements. The initial documented pathway is for clearly scoped tasks and early pilots; it ends with pilot evaluation and a recorded next-step decision. A separate pathway for larger or more complex use cases remains future work.
 
 ## Copyright and reuse
 
@@ -12,7 +12,9 @@ Portfolio-wide documentation lifecycle and cross-repository change control are m
 
 ![AI Enablement Documentation Model](repository-map.svg)
 
-## Core distinction
+Cross-repository documentation change control is governed separately by the [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle). It governs how proposed updates are reviewed and authorized; it is not an input or stage in the flowchart.
+
+## Method inputs
 
 - **AI governance** provides frameworks, obligations, responsibilities, and risk-management practices.
 - **Organizational readiness** describes the capabilities an organization currently has and may need.
@@ -20,18 +22,27 @@ Portfolio-wide documentation lifecycle and cross-repository change control are m
 
 These are connected inputs, but they are assessed separately before their implications are compared.
 
-## Intended method
+## Pathway model
 
-For a defined use case:
+The method is intended to support distinct pathways proportionate to use-case scope and complexity. Do not assume one short workflow is sufficient for every AI use case.
 
-1. Describe the solution, intended purpose, boundaries, users, data, and operating context.
-2. Identify relevant governance frameworks, external obligations, and stakeholder expectations.
-3. Derive the capabilities and controls required for this use case.
-4. Assess current organizational capabilities using evidence and clearly stated assumptions.
-5. Identify gaps and define actions, owners, and follow-up.
-6. Record a reasoned outcome, such as proceed, proceed with conditions, defer, or stop.
+### Current pathway: clearly scoped tasks and early pilots
 
-The method is intended to produce a traceable assessment and action plan. The specific criteria, evidence model, and decision rules remain to be developed and validated.
+This seven-step pathway is for a defined task or use case that can be bounded for an early pilot. It runs from understanding the task through pilot evaluation and a recorded decision about what happens next.
+
+1. **Understand the task.** Clarify the business objective and current state: the decision or process to improve, users, pain points, baseline performance, constraints, and accountable stakeholders.
+2. **Check suitability and feasibility.** Assess readiness and boundaries, including data availability and quality, technology and operating context, skills, risk, privacy, security, and governance. Consider whether AI is suitable at all.
+3. **Choose tools and design the workflow.** Shape the target workflow with business and technical owners; define tools, data needs, integrations, human review points, and expected outputs.
+4. **Agree ownership and safeguards.** Confirm accountable roles, human oversight, safeguards, controls, and the criteria that will be used to evaluate the pilot.
+5. **Test and pilot.** Test the bounded solution within the agreed scope and operating conditions.
+6. **Evaluate against agreed criteria.** Compare with the baseline and review quality, risks, user feedback, adoption, and outcomes against the criteria agreed in step 4.
+7. **Record the decision and next step.** Document the rationale, owner, and actions. Possible next steps include stopping, revising, extending the pilot, or assessing production readiness. An assessment of production readiness is not approval to deploy.
+
+The current pathway starts with a defined task or use case. Portfolio-wide discovery and prioritization across multiple use cases, and a broader strategy or multi-use-case roadmap, are outside this pathway.
+
+### Future pathway: larger or more complex use cases
+
+A more robust pathway for larger or more complex use cases will be developed separately. Its steps, depth, decision rules, and criteria for choosing it are not yet defined. Until that work is completed, do not treat the current seven-step pathway as sufficient for those use cases.
 
 ## Related repositories
 
@@ -42,4 +53,4 @@ The method is intended to produce a traceable assessment and action plan. The sp
 
 ## Status and limits
 
-This is a developing learning and portfolio method. It is not legal advice, a compliance determination, an audit, certification, or proof that a solution is safe or production-ready. Framework versions, applicable law, and project facts must be checked for each real use case.
+This is a developing learning and portfolio method. The scoped-task/early-pilot pathway is an initial approach to validate through use; detailed criteria, evidence expectations, pathway selection rules, and templates remain under development. It is not legal advice, a compliance determination, an audit, certification, or proof that a solution is safe or production-ready. Framework versions, applicable law, and project facts must be checked for each real use case.
