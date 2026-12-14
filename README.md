@@ -12,7 +12,12 @@ Portfolio-wide documentation lifecycle and cross-repository change control are m
 
 ![AI Enablement Documentation Model](repository-map.svg)
 
-Cross-repository documentation change control is governed separately by the [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle). It governs how proposed updates are reviewed and authorized; it is not an input or stage in the flowchart.
+## Cross-repository change control
+
+The [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle) governs cross-repository changes to methods, templates, framework interpretations, repository interfaces, and portfolio claims. It sets proportionate handling; for material changes, the process records the trigger, impact analysis, authorization, authoritative update, verification, release, and follow-up. AI assistants and agents require the portfolio owner's explicit prior approval before repository writes, unless an explicit, bounded waiver is recorded.
+
+This is a documentation-governance process, separate from the seven-step use-case pathway and from an AI system's operational lifecycle. See the [portfolio lifecycle process](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/process/documentation-lifecycle-and-change-management.md) and [AI Enablement Method-specific guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-enablement-method.md).
+
 
 ## Method inputs
 
