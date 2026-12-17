@@ -1,6 +1,6 @@
 # AI Enablement Method
 
-A developing method for applying different pathways to AI use cases by connecting governance, organizational readiness, and specific use-case requirements. The initial documented pathway is for clearly scoped tasks and early pilots; it ends with pilot evaluation and a recorded next-step decision. A separate pathway for larger or more complex use cases remains future work.
+A developing method for applying different pathways to AI use cases by connecting governance, organizational readiness, and specific use-case requirements. It includes a seven-step pathway for clearly scoped tasks and early pilots and a proposed full-lifecycle pathway for broader AI system implementation.
 
 ## Copyright and reuse
 
@@ -16,8 +16,7 @@ Portfolio-wide documentation lifecycle and cross-repository change control are m
 
 The [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle) governs cross-repository changes to methods, templates, framework interpretations, repository interfaces, and portfolio claims. It sets proportionate handling; for material changes, the process records the trigger, impact analysis, authorization, authoritative update, verification, release, and follow-up. AI assistants and agents require the portfolio owner's explicit prior approval before repository writes, unless an explicit, bounded waiver is recorded.
 
-This is a documentation-governance process, separate from the seven-step use-case pathway and from an AI system's operational lifecycle. See the [portfolio lifecycle process](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/process/documentation-lifecycle-and-change-management.md) and [AI Enablement Method-specific guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-enablement-method.md).
-
+This is a documentation-governance process, separate from the use-case pathways and from an AI system's operational lifecycle. See the [portfolio lifecycle process](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/process/documentation-lifecycle-and-change-management.md) and [AI Enablement Method-specific guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-enablement-method.md).
 
 ## Method inputs
 
@@ -29,9 +28,9 @@ These are connected inputs, but they are assessed separately before their implic
 
 ## Pathway model
 
-The method is intended to support distinct pathways proportionate to use-case scope and complexity. Do not assume one short workflow is sufficient for every AI use case.
+The method supports pathways proportionate to use-case scope and complexity. Use the [lifecycle-to-use-case mapping](pathways/lifecycle-connected-to-use-cases.md) to see how each pathway connects to the broader lifecycle steps. The mapping is a connection guide, not a complete set of pathway-selection rules.
 
-### Current pathway: clearly scoped tasks and early pilots
+### Clearly scoped tasks and early pilots
 
 This seven-step pathway is for a defined task or use case that can be bounded for an early pilot. It runs from understanding the task through pilot evaluation and a recorded decision about what happens next.
 
@@ -45,9 +44,9 @@ This seven-step pathway is for a defined task or use case that can be bounded fo
 
 The current pathway starts with a defined task or use case. Portfolio-wide discovery and prioritization across multiple use cases, and a broader strategy or multi-use-case roadmap, are outside this pathway.
 
-### Future pathway: larger or more complex use cases
+### AI Implementation Lifecycle
 
-A more robust pathway for larger or more complex use cases will be developed separately. Its steps, depth, decision rules, and criteria for choosing it are not yet defined. Until that work is completed, do not treat the current seven-step pathway as sufficient for those use cases.
+The [AI Implementation Lifecycle](pathways/ai-implementation-lifecycle.md) is a proposed eight-step pathway for full-lifecycle AI system work, from defining intended uses through development, release, operation, monitoring, feedback, and retirement. It has not yet been validated through application. The document explains how Microsoft Responsible AI materials informed its framing; it is not a Microsoft-prescribed process or a claim of conformance.
 
 ## Related repositories
 
@@ -58,4 +57,4 @@ A more robust pathway for larger or more complex use cases will be developed sep
 
 ## Status and limits
 
-This is a developing learning and portfolio method. The scoped-task/early-pilot pathway is an initial approach to validate through use; detailed criteria, evidence expectations, pathway selection rules, and templates remain under development. It is not legal advice, a compliance determination, an audit, certification, or proof that a solution is safe or production-ready. Framework versions, applicable law, and project facts must be checked for each real use case.
+This is a developing learning and portfolio method. The seven-step scoped-task/early-pilot pathway is an initial approach to validate through use. The AI Implementation Lifecycle is a proposed extension and also requires validation. Detailed criteria, evidence expectations, pathway selection rules, and templates remain under development. The method is not legal advice, a compliance determination, an audit, certification, or proof that a solution is safe or production-ready. Framework versions, applicable law, and project facts must be checked for each real use case.
